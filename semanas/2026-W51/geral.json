@@ -1,0 +1,25 @@
+{
+  "semana": "2026-W51",
+  "dias": [
+    "seg",
+    "ter",
+    "qua",
+    "qui",
+    "sex",
+    "sab"
+  ],
+  "visao_geral": "<p>Segunda e última semana do material disponível das duas eletivas de janeiro. Finanças Avançadas ocupa segunda, quarta e sexta; Comunicação, Negociação e Influência, terça, quinta e sábado. As pílulas de comunicação partem de materiais curtos e ficam abaixo de uma hora; cada uma declara o tempo real.</p><p>Em finanças, a semana sai da avaliação e entra nas transações. Na segunda, o início do capítulo de Damodaran sobre aquisições: as formas de comprar uma empresa, o prêmio, a evidência de que o ganho fica com o vendedor e os motivos do comprador. Na quarta e na sexta, o Guia do IPO da B3: a decisão de abrir o capital, os segmentos de listagem, a diferença entre oferta primária e secundária, a formação do preço e, por fim, as obrigações de informação da companhia aberta. Em comunicação, a terça lê com olho crítico o estudo sobre comunicação em rede, a quinta trata das três barreiras emocionais que travam uma discussão e o sábado, do trabalho entre pessoas que não se conhecem.</p><p>O fio dos seis dias é a distância entre valor e preço, e o papel da informação e das pessoas em fechá-la. O comprador paga prêmio porque acredita saber algo que o mercado não sabe, ou porque não quer perder a disputa; o IPO troca capital por transparência; a negociação trava quando o assunto vira identidade; e a integração depois do negócio depende de estranhos colaborarem. No calendário, a segunda-feira traz a entrega de uma atividade preparatória. Com esta semana, as duas disciplinas ativas chegam ao fim do material no Drive; a próxima geração depende de material novo ou de outra disciplina ativada.</p>",
+  "calendario": [
+    "14/12 Atividade Preparatória 1 de Integrating Business"
+  ],
+  "ted": {
+    "titulo": "How to turn a group of strangers into a team",
+    "palestrante": "Amy Edmondson",
+    "duracao_min": 13,
+    "link": "https://www.ted.com/talks/amy_edmondson_how_to_turn_a_group_of_strangers_into_a_team",
+    "embed": "https://embed.ted.com/talks/amy_edmondson_how_to_turn_a_group_of_strangers_into_a_team",
+    "verificado_em": "2026-12-13",
+    "porque": "É a palestra que o material de sábado resume; vale vê-la inteira antes de ler o complemento daquele dia. Ao assistir, anote o que os líderes do resgate fizeram de concreto e compare com a cadeia do complemento: dizer que não sabe, perguntar o que o outro traz, tornar seguro errar. Liga também com a segunda-feira: integrar duas empresas depois de uma aquisição é juntar estranhos em grande escala."
+  },
+  "aviso_domingo": "O plano de estudos da semana 51 está no ar: Finanças Avançadas e Comunicação, Negociação e Influência. TED da semana: How to turn a group of strangers into a team (Amy Edmondson, 13 min)."
+}

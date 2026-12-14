@@ -1,0 +1,39 @@
+# Confere as semanas em semanas/ e publica o site no GitHub Pages.
+# Roda a cada push na main (o Claude Duet grava as semanas por aqui) e à mão em Actions → publicar → Run workflow.
+# Uma semana com erro faz o job falhar antes do deploy: o site continua como estava e o resumo do job diz o porquê.
+name: publicar
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # a data de cada semana vem do commit que criou o geral.json
+      - name: Conferir e montar
+        env:
+          PALAVRAS_PROIBIDAS: ${{ secrets.PALAVRAS_PROIBIDAS }}
+        run: python3 -B ferramentas/construir.py --saida _site
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4
