@@ -51,14 +51,13 @@ Conferir antes de gravar, no próprio computador: `PALAVRAS_PROIBIDAS=… python
   "semana": "2026-W52",
   "dias": ["seg", "ter", "qua", "qui", "sex", "sab"],
   "visao_geral": "<p>…</p>",
-  "calendario": ["22/12 Entrega do trabalho de Finanças"],
   "ted": {"titulo": "…", "palestrante": "…", "duracao_min": 13, "link": "https://www.ted.com/talks/<slug>",
           "embed": "https://embed.ted.com/talks/<slug>", "porque": "…", "verificado_em": "AAAA-MM-DD"},
   "aviso_domingo": "opcional: a mensagem de domingo; sem ela, o texto padrão"
 }
 ```
 
-`ted` pode ser `null`. Para TEDx no YouTube, `embed` é `https://www.youtube-nocookie.com/embed/<id>`.
+`ted` pode ser `null`. `calendario` (lista de textos, opcional): sem ele a página não tem a parte de atividades do curso. Para TEDx no YouTube, `embed` é `https://www.youtube-nocookie.com/embed/<id>`.
 
 Semana de aulas presenciais: `semanas/2027-W08/presencial.json` no lugar das pílulas:
 

@@ -5,7 +5,7 @@ Roda no GitHub Actions (.github/workflows/publicar.yml) a cada push; só bibliot
 
 Entrada, escrita pelo Claude Duet (o formato está em LEIAME.md):
   semanas/<semana>/<dia>.json     uma pílula por dia (seg … sab)
-  semanas/<semana>/geral.json     visão geral, TED, calendário e a lista "dias"; gravado por último: sem ele
+  semanas/<semana>/geral.json     visão geral, TED e a lista "dias" (calendário opcional); gravado por último: sem ele
                                   a semana está em andamento e não é publicada
   semanas/<semana>/presencial.json  semana de aulas presenciais (no lugar das pílulas)
 
@@ -360,7 +360,7 @@ def montar_pagina(y, w, pilulas, visao, ted, cal, gerado_em, tpl):
         f'<tr><td><a href="#{p["dia"]}">{DIA_NOME[p["dia"]]}</a></td><td>{esc(fmt_data(dt.date.fromisoformat(p["data"]))[:5])}</td>'
         f'<td>{esc(p["disciplina_nome"])}</td><td>{esc(p["titulo"])}</td><td class="num">{p["tempo_leitura_min"] + p["tempo_complemento_min"]} min</td></tr>'
         for p in pilulas)
-    cal_html = ("<ul>" + "".join(f"<li>{esc(c)}</li>" for c in cal) + "</ul>") if cal else "<p>Nada marcado no calendário do curso para as próximas quatro semanas.</p>"
+    cal_html = ("<h3>Próximas atividades do curso</h3><ul>" + "".join(f"<li>{esc(c)}</li>" for c in cal) + "</ul>") if cal else ""
     if ted:
         ted_html = (f'<h2>TED da semana</h2><p class="ted-titulo">{esc(ted["titulo"])}</p>'
                     f'<p class="meta">{esc(ted["palestrante"])} · {int(ted["duracao_min"])} min</p>'
